@@ -10,5 +10,5 @@ clean_df <- clean_df[clean_df$q6 == 1,]
 
 # Analysis
 clean_df$timeSpent <- difftime(as.POSIXct(clean_df$timeEnd, format = "%Y-%m-%d %H:%M:%S"), as.POSIXct(clean_df$timeStart, format = "%Y-%m-%d %H:%M:%S"), units = "secs")
-
+hist(as.numeric(timeSpent))
                       
