@@ -13,3 +13,4 @@ clean_df$timeSpent <- difftime(as.POSIXct(clean_df$timeEnd, format = "%Y-%m-%d %
 hist(as.numeric(timeSpent))
 frequency_tables_list <- lapply(clean_df[, 5:14], table)
 lapply(frequency_tables_list, barplot)
+sum(clean_df$q1 >= clean_df$q2 & clean_df$q2 != clean_df$q3, na.rm = TRUE)
